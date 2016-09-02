@@ -24,7 +24,7 @@ http://upic.me/i/fd/bl9xx.png
 
 
 หน้า About Slide
-http://upic.me/i/mb/mxxxz.png
+![](https://upic.me/i/mb/mxxxz.png)
 
 ผลลัพธ์ เมื่อคลิก เมนู
 http://upic.me/i/wo/0asdsad.png
